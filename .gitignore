@@ -1,0 +1,6 @@
+.env
+.vscode/
+cache/
+out/
+docs/
+broadcast/
